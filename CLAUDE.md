@@ -23,4 +23,3 @@ cargo run -- <input.png> <output.png>
 ## 今後の拡張候補
 
 - PNG以外の入力形式対応（image crateが対応済みなので小さな変更で可能）
-- 色の一致判定にtolerance（許容誤差）を持たせる（JPEG由来の画像など微妙に色が異なるケース向け）
